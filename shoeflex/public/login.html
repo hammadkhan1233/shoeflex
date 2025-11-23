@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login - ShoeFlex</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header>
+  <div class="brand">ShoeFlex</div>
+  <nav>
+    <a href="/">Home</a>
+    <a href="/products.html">Shop</a>
+    <a href="/cart.html">Cart (<span id="cart-count">0</span>)</a>
+    <a href="/profile.html" id="nav-user">Account</a>
+    <a href="/login.html" id="nav-auth">Login</a>
+  </nav>
+</header>
+
+<div class="auth-container">
+  <h2>Welcome Back</h2>
+  <p style="margin-bottom:1rem;color:#6b7280;">Login to manage your orders and wishlist.</p>
+  <form id="login-form">
+    <div class="input-group">
+      <label>Email</label>
+      <input type="email" id="email" required>
+    </div>
+    <div class="input-group">
+      <label>Password</label>
+      <input type="password" id="password" required>
+    </div>
+    <button class="btn-primary" type="submit">Login</button>
+  </form>
+  <p style="margin-top:0.75rem;font-size:0.85rem;">Don't have an account? <a href="/signup.html">Sign up</a></p>
+  <p id="msg" style="margin-top:0.5rem;font-size:0.85rem;color:#b91c1c;"></p>
+</div>
+
+<footer>
+  &copy; <span id="year"></span> ShoeFlex.
+</footer>
+
+<script src="/app.js"></script>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  window.addEventListener('DOMContentLoaded', () => {
+    syncCartCount();
+    refreshNav();
+    setupLoginForm();
+  });
+</script>
+</body>
+</html>

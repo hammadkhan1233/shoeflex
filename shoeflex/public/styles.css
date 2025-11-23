@@ -1,0 +1,195 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+body {
+  background: #f4f5f7;
+  color: #111827;
+}
+
+header {
+  background: linear-gradient(135deg, #111827, #1f2937);
+  color: white;
+  padding: 1rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+nav a {
+  color: #e5e7eb;
+  margin-left: 1rem;
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+nav a:hover {
+  color: white;
+}
+
+.hero {
+  padding: 3rem 2rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 2rem;
+  align-items: center;
+}
+
+.hero-text h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.hero-text p {
+  color: #4b5563;
+  margin-bottom: 1.5rem;
+}
+
+.btn-primary {
+  background: #111827;
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+.btn-primary:hover {
+  opacity: 0.9;
+}
+
+.hero-image {
+  text-align: center;
+}
+
+.hero-image img {
+  max-width: 100%;
+  border-radius: 1.5rem;
+}
+
+.section {
+  padding: 2rem;
+}
+
+.section-title {
+  font-size: 1.4rem;
+  margin-bottom: 1rem;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.25rem;
+}
+
+.card {
+  background: white;
+  border-radius: 1rem;
+  padding: 1rem;
+  box-shadow: 0 4px 10px rgba(15, 23, 42, 0.08);
+  display: flex;
+  flex-direction: column;
+}
+
+.card img {
+  border-radius: 0.75rem;
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  margin-bottom: 0.75rem;
+}
+
+.card h3 {
+  font-size: 1rem;
+  margin-bottom: 0.25rem;
+}
+
+.card p {
+  font-size: 0.9rem;
+  color: #6b7280;
+  margin-bottom: 0.25rem;
+}
+
+.price {
+  font-weight: 600;
+  margin-top: 0.5rem;
+}
+
+.card button {
+  margin-top: 0.75rem;
+  padding: 0.5rem;
+  border-radius: 999px;
+  border: none;
+  background: #111827;
+  color: white;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.card button:hover {
+  opacity: 0.9;
+}
+
+.auth-container {
+  max-width: 420px;
+  margin: 3rem auto;
+  background: white;
+  padding: 2rem;
+  border-radius: 1.25rem;
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.12);
+}
+
+.auth-container h2 {
+  margin-bottom: 1rem;
+}
+
+.input-group {
+  margin-bottom: 0.9rem;
+}
+
+.input-group label {
+  font-size: 0.85rem;
+  color: #4b5563;
+  display: block;
+  margin-bottom: 0.25rem;
+}
+
+.input-group input, .input-group select {
+  width: 100%;
+  padding: 0.6rem;
+  border-radius: 0.75rem;
+  border: 1px solid #d1d5db;
+}
+
+.input-group input:focus {
+  outline: none;
+  border-color: #111827;
+}
+
+footer {
+  margin-top: 2rem;
+  padding: 1rem 2rem;
+  text-align: center;
+  font-size: 0.85rem;
+  color: #6b7280;
+  background: white;
+  border-top: 1px solid #e5e7eb;
+}
+
+.badge {
+  background: #f97316;
+  color: white;
+  font-size: 0.7rem;
+  padding: 0.15rem 0.4rem;
+  border-radius: 999px;
+  margin-left: 0.25rem;
+}

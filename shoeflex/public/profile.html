@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Your Account - ShoeFlex</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header>
+  <div class="brand">ShoeFlex</div>
+  <nav>
+    <a href="/">Home</a>
+    <a href="/products.html">Shop</a>
+    <a href="/cart.html">Cart (<span id="cart-count">0</span>)</a>
+    <a href="/profile.html" id="nav-user">Account</a>
+    <a href="#" id="nav-auth" onclick="logout()">Logout</a>
+  </nav>
+</header>
+
+<section class="section">
+  <h2 class="section-title">Your Profile</h2>
+  <div id="profile-info"></div>
+</section>
+
+<section class="section">
+  <h2 class="section-title">Your Orders</h2>
+  <div id="orders"></div>
+</section>
+
+<footer>
+  &copy; <span id="year"></span> ShoeFlex.
+</footer>
+
+<script src="/app.js"></script>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  window.addEventListener('DOMContentLoaded', () => {
+    syncCartCount();
+    loadProfile();
+  });
+</script>
+</body>
+</html>

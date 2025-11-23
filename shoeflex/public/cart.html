@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Your Cart - ShoeFlex</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header>
+  <div class="brand">ShoeFlex</div>
+  <nav>
+    <a href="/">Home</a>
+    <a href="/products.html">Shop</a>
+    <a href="/cart.html">Cart (<span id="cart-count">0</span>)</a>
+    <a href="/profile.html" id="nav-user">Account</a>
+    <a href="/login.html" id="nav-auth">Login</a>
+  </nav>
+</header>
+
+<section class="section">
+  <h2 class="section-title">Your Cart</h2>
+  <div id="cart-items"></div>
+  <h3 style="margin-top:1rem;">Total: ₹<span id="cart-total">0</span></h3>
+  <button class="btn-primary" style="margin-top:1rem;" onclick="checkout()">Place Order</button>
+  <p id="msg" style="margin-top:0.5rem;font-size:0.85rem;color:#16a34a;"></p>
+</section>
+
+<footer>
+  &copy; <span id="year"></span> ShoeFlex.
+</footer>
+
+<script src="/app.js"></script>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  window.addEventListener('DOMContentLoaded', () => {
+    syncCartCount();
+    refreshNav();
+    renderCart();
+  });
+</script>
+</body>
+</html>

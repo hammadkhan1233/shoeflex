@@ -1,0 +1,16 @@
+const mongoose = require('mongoose');
+
+const productSchema = new mongoose.Schema({
+  name: { type: String, required: true, trim: true },
+  brand: { type: String, required: true, trim: true },
+  category: { type: String, required: true, trim: true },
+  description: { type: String, required: true },
+  price: { type: Number, required: true },
+  sizes: [{ type: Number }],
+  imageUrl: { type: String, default: '/images/default-shoe.png' },
+  rating: { type: Number, default: 4.5 },
+  numReviews: { type: Number, default: 0 },
+  countInStock: { type: Number, default: 0 }
+}, { timestamps: true });
+
+module.exports = mongoose.model('Product', productSchema);

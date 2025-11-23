@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ShoeFlex - All Shoes</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header>
+  <div class="brand">ShoeFlex</div>
+  <nav>
+    <a href="/">Home</a>
+    <a href="/products.html">Shop</a>
+    <a href="/cart.html">Cart (<span id="cart-count">0</span>)</a>
+    <a href="/profile.html" id="nav-user">Account</a>
+    <a href="/login.html" id="nav-auth">Login</a>
+  </nav>
+</header>
+
+<section class="section">
+  <h2 class="section-title">All Shoes</h2>
+  <div class="input-group">
+    <label>Search</label>
+    <input type="text" id="search" placeholder="Search shoes by name...">
+  </div>
+  <div class="input-group">
+    <label>Category</label>
+    <select id="category">
+      <option value="">All</option>
+      <option>Sports</option>
+      <option>Casual</option>
+      <option>Formal</option>
+      <option>Sneakers</option>
+      <option>Kids</option>
+    </select>
+  </div>
+  <button class="btn-primary" onclick="filterProducts()">Filter</button>
+</section>
+
+<section class="section">
+  <div class="product-grid" id="product-list"></div>
+</section>
+
+<footer>
+  &copy; <span id="year"></span> ShoeFlex.
+</footer>
+
+<script src="/app.js"></script>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  window.addEventListener('DOMContentLoaded', () => {
+    loadAllProducts();
+    syncCartCount();
+    refreshNav();
+  });
+</script>
+</body>
+</html>
